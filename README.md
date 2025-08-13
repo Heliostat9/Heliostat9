@@ -1,5 +1,5 @@
 # Привет, я Артем! 👋
-🚀 Backend-разработчик (PHP, Go) | 🧠 Laravel & Yii2 | 📍 Россия / удалённо
+🚀 Backend-разработчик (PHP, Go) | 🧠 Bitrix, Laravel & Yii2 | 📍 Россия / удалённо
 # 🔹 Краткое обо мне
 - 💻 Опыт: 1+ год коммерческой разработки  
 - ⚡ Интересы: высоконагруженные системы, интеграции, AI и автоматизация бизнеса
@@ -11,6 +11,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
 **Инструменты:**  
+![1C-Bitrix](https://img.shields.io/badge/1C--Bitrix-EE1E25?logo=bitrix24&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
 ![Yii2](https://img.shields.io/badge/Yii2-41B883?logo=yii&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
